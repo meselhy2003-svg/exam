@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Yummy Exam — Clone</title>
+
+  
+  <link href="./css/bootstrap.min.css" rel="stylesheet">
+
+  
+  <link href="./css/bootstrap.min.css" rel="stylesheet">
+
+  
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+
+  
+  <div class="left-rail" id="leftRail">
+    <img src="./logo (1).png" alt="logo" class="logo" id="logoImg">
+    <div class="menu-toggle" id="railToggle">☰</div>
+    <div style="flex:1"></div>
+    <div class="socials">
+      <i class="bi bi-globe"></i>
+    </div>
+  </div>
+
+  
+  <aside class="side-panel" id="sidePanel">
+    <div class="close-x" id="closeX">✕</div>
+    <nav class="mt-1">
+      <a href="#" class="side-link" data-action="search">Search</a>
+      <a href="#" class="side-link" data-action="categories">Categories</a>
+      <a href="#" class="side-link" data-action="area">Area</a>
+      <a href="#" class="side-link" data-action="ingredients">Ingredients</a>
+      <a href="#" class="side-link" data-action="contact">Contact Us</a>
+    </nav>
+
+    <div style="position:absolute; bottom:56px; left:18px;">
+      <small style="color:#888">Copyright Â© 2019 All Rights Reserved.</small>
+    </div>
+  </aside>
+
+  
+  <main class="container main-content">
+    <div id="panel"></div>
+
+    <h5 id="results-title" class="results-title">أشهر الأكلات</h5>
+    <div id="mealsGrid" class="grid mb-4"></div>
+    <div id="load-note" class="text-muted small"></div>
+  </main>
+
+  
+  <div class="modal fade" id="mealModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-xl modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 id="mealModalLabel" class="modal-title"></h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+        </div>
+        <div class="modal-body" id="meal-modal-body"></div>
+      </div>
+    </div>
+  </div>
+
+  
+  <img id="heroPreview" src="/mnt/data/36a5d229-c79a-428f-a20d-a74d183383ed.png" alt="hero" style="display:none">
+
+  
+  <script src="./js/bootstrap.bundle.min.js"></script>
+  <script src="./script.js"></script>
+</body>
+</html>
